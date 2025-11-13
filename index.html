@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Import Styles -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <!-- Import Vue.js -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+    <div id="app">
+        <input type="text" id="inputField" v-model="word">
+        <button class="button" id="btnSave" @click=Save>Save</button>
+        <button class="button" id="btnShow" v-if="!show" @click=Show>Show</button>
+        <button class="button" id="btnShow" v-if="show" @click=Show>Hide</button>
+        <button class="button" id="btnClear" @click=Clear>Clear</button>
+
+        <div v-show="show" id="message">{{ message }}</div>
+    </div>
+
+    <!-- Import App -->
+    <script src="index.js"></script>
+</body>
+</html>
